@@ -66,6 +66,19 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'uference',
+    name: 'Uference',
+    role: 'Co-Founder',
+    meta: ['Early stage', 'Started Dec 2026'],
+    url: 'https://uference.com',
+    tech: ['HTML', 'CSS', 'Netlify Forms'],
+    bullets: [
+      'I’m building Uference, an early-stage marketplace that will connect small-business owners with vetted ML engineers who build private AI models that run on the owner’s own hardware, so client data never leaves the building. Right now I’m interviewing business owners and running a waitlist.',
+      'Landing page with separate waitlists for business owners and engineers, live at uference.com.',
+      'Brand line: "Your data, your hardware, your control."',
+    ],
+  },
+  {
     id: 'ypinr',
     name: 'YPINR',
     role: 'Developer & Co-Founder',
