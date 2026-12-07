@@ -1,5 +1,5 @@
 import { Section } from '../components/Layout'
-import { PROFILE } from '../data/resume'
+import { YPINR_URL } from '../data/resume'
 
 export function About() {
   return (
@@ -19,7 +19,7 @@ export function About() {
         </li>
         <li>
           I co-founded{' '}
-          <a className="link-underline text-fg" href={PROFILE.website} target="_blank" rel="noopener noreferrer">
+          <a className="link-underline text-fg" href={YPINR_URL} target="_blank" rel="noopener noreferrer">
             YPINR
           </a>
           , an AI scam-prevention platform my 4-person team built at HopHacks 2026 (Johns Hopkins). It detects scam calls and messages and is live at

@@ -209,7 +209,7 @@ export function Intro() {
           </Row>
           <Row icon={<Globe className={ic} aria-hidden="true" />}>
             <a className="link-underline" href={PROFILE.website} target="_blank" rel="noopener noreferrer">
-              yourprinceisnotreal.net
+              uference.com
             </a>
           </Row>
           <Row icon={<BriefcaseBusiness className={ic} aria-hidden="true" />}>
