@@ -68,7 +68,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'uference',
     name: 'Uference',
-    role: 'Co-Founder',
+    role: 'Founder',
     meta: ['Early stage', 'Started Dec 2026'],
     url: 'https://uference.com',
     tech: ['HTML', 'CSS', 'Netlify Forms'],

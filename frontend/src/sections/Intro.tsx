@@ -90,7 +90,7 @@ function PixelField() {
   )
 }
 
-const ROLES = ['Computer Science @ GMU', 'Co-Founder @ Uference', 'Seeking SWE internships']
+const ROLES = ['Computer Science @ GMU', 'Founder @ Uference', 'Seeking SWE internships']
 
 /** Subtitle that flips through a few true one-liners. */
 function FlipText() {
@@ -194,7 +194,7 @@ export function Intro() {
         <ul className="space-y-2.5 p-4 sm:border-r sm:border-line">
           <Row icon={<Code className={ic} aria-hidden="true" />}>CS @ George Mason University</Row>
           <Row icon={<Lightbulb className={ic} aria-hidden="true" />}>
-            Co-Founder @{' '}
+            Founder @{' '}
             <a className="link-underline" href="https://uference.com" target="_blank" rel="noopener noreferrer">
               Uference
             </a>
