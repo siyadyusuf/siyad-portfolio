@@ -1,4 +1,4 @@
-import { ChevronDown, Link2, Network, PackageSearch } from 'lucide-react'
+import { ChevronDown, Cpu, Link2, Network, PackageSearch } from 'lucide-react'
 import { useId, useState, type ReactNode } from 'react'
 import { Section } from '../components/Layout'
 import { VirusCanvas } from '../components/VirusCanvas'
@@ -23,6 +23,7 @@ function VirusGlyph({ className = 'size-3.5' }: { className?: string }) {
 }
 
 const ICONS: Record<string, ReactNode> = {
+  uference: <Cpu className="size-3.5" aria-hidden="true" />,
   ypinr: <VirusGlyph />,
   homelab: <Network className="size-3.5" aria-hidden="true" />,
   inventory: <PackageSearch className="size-3.5" aria-hidden="true" />,

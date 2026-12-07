@@ -11,9 +11,12 @@ export const PROFILE = {
   /** Exact profile URLs from linktr.ee/siyadyusuf (__NEXT_DATA__ links), fetched 2026-10-06. Not on the resume. */
   instagram: 'https://www.instagram.com/siyadyusuf_',
   tiktok: 'https://www.tiktok.com/@yad2locked_',
-  website: 'https://yourprinceisnotreal.net/',
+  website: 'https://uference.com',
   resumePdf: '/Siyad_Yusuf_Resume.pdf',
 }
+
+/** YPINR site. Separate from PROFILE.website, which is the profile globe link. */
+export const YPINR_URL = 'https://yourprinceisnotreal.net/'
 
 export interface EducationItem {
   school: string
@@ -66,11 +69,24 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'uference',
+    name: 'Uference',
+    role: 'Founder',
+    meta: ['Early stage', 'Started Dec 2026'],
+    url: 'https://uference.com',
+    tech: ['HTML', 'CSS', 'Netlify Forms'],
+    bullets: [
+      'I’m building Uference, an early-stage marketplace that will connect small-business owners with vetted ML engineers who build private AI models that run on the owner’s own hardware, so client data never leaves the building. Right now I’m interviewing business owners and running a waitlist.',
+      'Landing page with separate waitlists for business owners and engineers, live at uference.com.',
+      'Brand line: "Your data, your hardware, your control."',
+    ],
+  },
+  {
     id: 'ypinr',
     name: 'YPINR',
     role: 'Developer & Co-Founder',
     meta: ['4-Person Team', 'HopHacks 2026, Johns Hopkins'],
-    url: 'https://yourprinceisnotreal.net/',
+    url: YPINR_URL,
     tech: ['React', 'Vite', 'Python', 'PostgreSQL', 'TF-IDF', 'ElevenLabs API', 'xAI Grok API', 'Chrome Extension (MV3)', 'GitHub Actions'],
     bullets: [
       'Co-founded and built an AI scam-prevention platform detecting scam calls and messages, backed by a public encyclopedia of 30+ scam methods; live at yourprinceisnotreal.net.',
