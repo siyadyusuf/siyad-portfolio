@@ -1,6 +1,8 @@
 /**
- * Facts taken from /public/Siyad_Yusuf_Resume.pdf (pdftotext -layout).
- * Do not add anything here that is not in the resume.
+ * Facts taken from /public/Siyad_Yusuf_Resume.pdf (pdftotext -layout),
+ * plus items the site owner asked to add from the live blog, the chip-viewer
+ * repo, and the Uference copy supplied for this update.
+ * Experience bullets are copied from the resume only.
  */
 export const PROFILE = {
   name: 'Siyad Yusuf',
@@ -18,6 +20,12 @@ export const PROFILE = {
 /** YPINR site. Separate from PROFILE.website, which is the profile globe link. */
 export const YPINR_URL = 'https://yourprinceisnotreal.net/'
 
+/** Live blog post about the Qwen evaluation / fine-tuning project. */
+export const LLM_EVAL_POST_URL = '/blog/fine-tuning-a-4b-qwen-model-for-health-related-tasks'
+
+export const UFERENCE_DESCRIPTION =
+  "I co-founded Uference, private AI for small accounting, tax and law firms. It runs on a computer in the firm's own office, so client files stay there. It answers questions about a document, shows the line each answer came from, and helps draft client emails."
+
 export interface EducationItem {
   school: string
   location: string
@@ -31,6 +39,38 @@ export const EDUCATION: EducationItem[] = [
 ]
 
 export const COURSEWORK = ['Data Structures & Algorithms', 'Computer Systems', 'Formal Methods & Models', 'Object-Oriented Programming']
+
+export interface ExperienceItem {
+  role: string
+  employer: string
+  location: string
+  date: string
+  bullets: string[]
+}
+
+/** Roles, employers, dates and bullets copied from the resume PDF EXPERIENCE section. */
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: 'Geek Squad IT Support',
+    employer: 'Best Buy',
+    location: 'Fairfax, VA',
+    date: 'Jan 2026 – Present',
+    bullets: [
+      'Diagnose and resolve hardware, OS, peripheral, and network connectivity issues across a wide range of computers and consumer devices, handling ~10 tickets per day.',
+      'Set up and configure Windows and macOS devices, translating technical issues into clear guidance for non-technical customers.',
+      'Log diagnostics and resolutions in the ticketing system while managing service requests in a fast-paced, customer-facing environment.',
+    ],
+  },
+  {
+    role: 'Apple Representative',
+    employer: 'Best Buy',
+    location: 'Fairfax, VA',
+    date: 'Apr 2025 – Dec 2025',
+    bullets: [
+      'Advised ~35 customers per shift on device compatibility, setup, and configuration across Mac, iPhone, iPad, and Apple Watch, resolving basic troubleshooting on the spot and translating technical features into plain-language recommendations for customers of all technical levels.',
+    ],
+  },
+]
 
 /** Skill groups exactly as they appear on resume v2 (coursework is shown under Education). */
 export const SKILL_GROUPS: { group: string; items: string[] }[] = [
@@ -71,14 +111,22 @@ export const PROJECTS: Project[] = [
   {
     id: 'uference',
     name: 'Uference',
-    role: 'Founder',
+    role: 'Co-founder & CEO',
     meta: ['Early stage', 'Started Dec 2026'],
     url: 'https://uference.com',
-    tech: ['HTML', 'CSS', 'Netlify Forms'],
+    tech: ['Python', 'Local LLMs', 'Document Q&A', 'OCR'],
+    bullets: [UFERENCE_DESCRIPTION],
+  },
+  {
+    id: 'llm-eval',
+    name: 'Domain-Specific LLM Evaluation & Fine-Tuning',
+    url: LLM_EVAL_POST_URL,
+    tech: ['Python', 'Ollama', 'Qwen', 'JSON'],
     bullets: [
-      'I’m building Uference, an early-stage marketplace that will connect small-business owners with vetted ML engineers who build private AI models that run on the owner’s own hardware, so client data never leaves the building. Right now I’m interviewing business owners and running a waitlist.',
-      'Landing page with separate waitlists for business owners and engineers, live at uference.com.',
-      'Brand line: "Your data, your hardware, your control."',
+      'Built a benchmark of healthcare administrative tasks with difficulty labels and structured JSON answers, designed from interviews with industry operators.',
+      'Wrote a Python evaluation harness that prompts a local open-weight LLM (Qwen 4B), parses and grades its JSON output, and logs every run for reproducible baselines.',
+      'Preparing LoRA fine-tuning on a local GPU (RTX 3070) to measure improvement over the base model.',
+      'Blog: using Qwen 3.5 (4B parameters) locally with Ollama; built a way to test it and got a baseline score, with fine-tuning next.',
     ],
   },
   {
@@ -94,6 +142,16 @@ export const PROJECTS: Project[] = [
       'Built an on-device Chrome extension (Manifest V3) flagging risky text across 5 social media platforms with zero data uploaded off-device; awaiting Chrome Web Store verification.',
       'Built Python/Postgres backend with TF-IDF retrieval over 100+ indexed scam records.',
       'Developed React/Vite frontend with automated deployment through GitHub Actions.',
+    ],
+  },
+  {
+    id: 'chip-viewer',
+    name: 'chip-viewer',
+    url: 'https://chip-viewer.vercel.app',
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Three.js', 'Sketchfab'],
+    bullets: [
+      'Library of 3D rendered computer components along with specific descriptions.',
+      'Educational static site (Vite, React, TypeScript, and Tailwind) for browsing Sketchfab embeds of current and legacy computer chips and components.',
     ],
   },
   {
@@ -117,5 +175,11 @@ export const PROJECTS: Project[] = [
   },
 ]
 
-/** Recognition: exactly one item, by request. Resume line: "Best ElevenLabs AI Award | HopHacks 2026, Johns Hopkins". */
-export const RECOGNITION = [{ title: 'ElevenLabs Best Use of AI', tag: 'Award', detail: ['HopHacks 2026', 'Johns Hopkins'], project: 'YPINR' }]
+/**
+ * Recognition. Resume: "Top 10 of 100 · Best ElevenLabs AI Award | HopHacks 2026, Johns Hopkins".
+ * Existing award title kept; Top 10 of 100 added beside it.
+ */
+export const RECOGNITION = [
+  { title: 'ElevenLabs Best Use of AI', tag: 'Award', detail: ['HopHacks 2026', 'Johns Hopkins'], project: 'YPINR' },
+  { title: 'Top 10 of 100', tag: 'Finalist', detail: ['HopHacks 2026', 'Johns Hopkins'], project: 'YPINR' },
+]
