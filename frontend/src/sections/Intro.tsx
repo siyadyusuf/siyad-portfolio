@@ -6,7 +6,7 @@ import { PROFILE } from '../data/resume'
 
 const TERMINAL = [
   { cmd: 'whoami', out: 'siyad yusuf · computer science @ george mason university' },
-  { cmd: 'cat ./now.txt', out: 'seeking software engineering internships and new grad roles' },
+  { cmd: 'cat ./now.txt', out: 'seeking software and ML internships and new grad roles' },
 ]
 
 function useReducedMotion() {
@@ -90,7 +90,12 @@ function PixelField() {
   )
 }
 
-const ROLES = ['Computer Science @ GMU', 'Co-founder & CEO @ Uference', 'Seeking SWE internships and new grad roles']
+const ROLES = [
+  'Computer Science @ GMU',
+  'Co-founder & CEO @ Uference',
+  'Forward Deployed Engineer Intern',
+  'Seeking SWE/ML internships and new grad roles',
+]
 
 /** Subtitle that flips through a few true one-liners. */
 function FlipText() {
@@ -143,7 +148,7 @@ export function Intro() {
         <div className="shrink-0 border-r border-line p-3">
           <div className="relative grid size-24 place-items-center rounded-full border border-border bg-[radial-gradient(circle_at_30%_25%,#27272a,#0b0b0d_70%)] text-zinc-100 sm:size-28">
             <Monogram className="h-7 sm:h-8" />
-            <span className="absolute right-1.5 bottom-1.5 flex size-4 items-center justify-center rounded-full bg-bg" title="Open to internships and new grad roles">
+            <span className="absolute right-1.5 bottom-1.5 flex size-4 items-center justify-center rounded-full bg-bg" title="Open to software and ML internships and new grad roles">
               <span className="size-2.5 rounded-full bg-accent shadow-[0_0_10px_var(--color-accent)]" />
             </span>
           </div>
@@ -199,7 +204,7 @@ export function Intro() {
               Uference
             </a>
           </Row>
-          <Row icon={<GraduationCap className={ic} aria-hidden="true" />}>B.S. expected May 2027</Row>
+          <Row icon={<GraduationCap className={ic} aria-hidden="true" />}>B.S. expected Aug 2027</Row>
         </ul>
         <ul className="space-y-2.5 border-t border-line p-4 sm:border-t-0">
           <Row icon={<Mail className={ic} aria-hidden="true" />}>
@@ -214,7 +219,7 @@ export function Intro() {
           </Row>
           <Row icon={<BriefcaseBusiness className={ic} aria-hidden="true" />}>
             <span>
-              Open to SWE internships and new grad roles{' '}
+              Open to SWE/ML internships and new grad roles{' '}
               <span className="relative inline-flex size-2 align-middle">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent/60 motion-reduce:animate-none" />
                 <span className="relative inline-flex size-2 rounded-full bg-accent" />

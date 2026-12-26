@@ -119,6 +119,8 @@ export const SKILL_ICONS: Record<string, SkillIcon> = {
   'Local LLMs': b(siOllama),
   Ollama: b(siOllama),
   Qwen: l(Bot),
+  Gemini: l(Sparkles),
+  LoRA: l(Sparkles),
   'Document Q&A': l(Search),
   OCR: l(ScanText),
   'Tailwind CSS': b(siTailwindcss),

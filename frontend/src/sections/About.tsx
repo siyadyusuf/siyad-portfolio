@@ -16,8 +16,13 @@ export function About() {
           {uferenceRest}
         </li>
         <li>
+          I’m a <span className="text-fg">Forward Deployed Engineer Intern</span> at <span className="text-fg">EngineeRD Solutions</span> (Dec 2026 –
+          Present, Fairfax, VA, Hybrid). Learning to work directly with small businesses: understanding how they work, defining the problem, and
+          building and testing simple AI workflow tools with sample data.
+        </li>
+        <li>
           I’m Siyad, a <span className="text-fg">Computer Science</span> student at <span className="text-fg">George Mason University</span> (B.S.
-          expected May 2027), looking for software engineering internships and new grad roles.
+          expected Aug 2027), looking for software and ML internships and new grad roles.
         </li>
         <li>
           I co-founded{' '}

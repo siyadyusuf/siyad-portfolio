@@ -158,7 +158,7 @@ export function SiteFooter() {
       <Column>
         <div className="screen-line-bottom flex flex-wrap items-center justify-between gap-2 px-4 py-3">
           <p className="font-mono text-sm text-fg">siyadyusuf</p>
-          <p className="text-sm text-muted">CS @ George Mason University · open to SWE internships and new grad roles</p>
+          <p className="text-sm text-muted">CS @ George Mason University · open to SWE/ML internships and new grad roles</p>
         </div>
         <dl className="screen-line-bottom grid grid-cols-2 sm:grid-cols-4">
           <div className={`${cell} border-r border-line`}>

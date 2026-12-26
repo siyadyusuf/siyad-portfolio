@@ -7,7 +7,7 @@
 export const PROFILE = {
   name: 'Siyad Yusuf',
   email: 'syusuf9@gmu.edu',
-  linkedin: 'https://www.linkedin.com/in/siyad-yusuf-08b446263/',
+  linkedin: 'https://www.linkedin.com/in/siyadyusuf/',
   github: 'https://github.com/siyadyusuf',
   githubUser: 'siyadyusuf',
   /** Exact profile URLs from linktr.ee/siyadyusuf (__NEXT_DATA__ links), fetched 2026-10-06. Not on the resume. */
@@ -34,8 +34,8 @@ export interface EducationItem {
 }
 
 export const EDUCATION: EducationItem[] = [
-  { school: 'George Mason University', location: 'Fairfax, VA', degree: 'B.S. in Computer Science', date: 'Expected May 2027' },
-  { school: 'Northern Virginia Community College', location: 'Annandale, VA', degree: 'A.S. in Computer Science', date: 'April 2024' },
+  { school: 'George Mason University', location: 'Fairfax, VA', degree: 'B.S. in Computer Science', date: 'Apr 2024 – Aug 2027' },
+  { school: 'Northern Virginia Community College', location: 'Annandale, VA', degree: "Associate's degree, Computer Science", date: 'Sep 2022 – Feb 2024' },
 ]
 
 export const COURSEWORK = ['Data Structures & Algorithms', 'Computer Systems', 'Formal Methods & Models', 'Object-Oriented Programming']
@@ -48,13 +48,26 @@ export interface ExperienceItem {
   bullets: string[]
 }
 
-/** Roles, employers, dates and bullets copied from the resume PDF EXPERIENCE section. */
+/**
+ * Experience. EngineeRD role, dates, and description from LinkedIn / the requested update.
+ * Geek Squad and Apple Representative dates updated to the requested LinkedIn ranges.
+ * Earlier Best Buy bullets remain the resume wording already on the site.
+ */
 export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: 'Forward Deployed Engineer Intern',
+    employer: 'EngineeRD Solutions',
+    location: 'Fairfax, VA (Hybrid)',
+    date: 'Dec 2026 – Present',
+    bullets: [
+      'Learning to work directly with small businesses: understanding how they work, defining the problem, and building and testing simple AI workflow tools with sample data.',
+    ],
+  },
   {
     role: 'Geek Squad IT Support',
     employer: 'Best Buy',
     location: 'Fairfax, VA',
-    date: 'Jan 2026 – Present',
+    date: 'Apr 2025 – Dec 2026',
     bullets: [
       'Diagnose and resolve hardware, OS, peripheral, and network connectivity issues across a wide range of computers and consumer devices, handling ~10 tickets per day.',
       'Set up and configure Windows and macOS devices, translating technical issues into clear guidance for non-technical customers.',
@@ -65,7 +78,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Apple Representative',
     employer: 'Best Buy',
     location: 'Fairfax, VA',
-    date: 'Apr 2025 – Dec 2025',
+    date: 'Jun 2024 – Apr 2025',
     bullets: [
       'Advised ~35 customers per shift on device compatibility, setup, and configuration across Mac, iPhone, iPad, and Apple Watch, resolving basic troubleshooting on the spot and translating technical features into plain-language recommendations for customers of all technical levels.',
     ],
@@ -120,13 +133,13 @@ export const PROJECTS: Project[] = [
   {
     id: 'llm-eval',
     name: 'Domain-Specific LLM Evaluation & Fine-Tuning',
+    meta: ['Nov 2026 – Present'],
     url: LLM_EVAL_POST_URL,
-    tech: ['Python', 'Ollama', 'Qwen', 'JSON'],
+    tech: ['Python', 'Qwen', 'Gemini', 'LoRA'],
     bullets: [
-      'Built a benchmark of healthcare administrative tasks with difficulty labels and structured JSON answers, designed from interviews with industry operators.',
-      'Wrote a Python evaluation harness that prompts a local open-weight LLM (Qwen 4B), parses and grades its JSON output, and logs every run for reproducible baselines.',
-      'Preparing LoRA fine-tuning on a local GPU (RTX 3070) to measure improvement over the base model.',
-      'Blog: using Qwen 3.5 (4B parameters) locally with Ollama; built a way to test it and got a baseline score, with fine-tuning next.',
+      'Built a 92-task benchmark of healthcare administrative tasks and a Python harness that runs each task 3 times against a local open model (Qwen 4B), then grades and logs every run.',
+      'The base model scores about 27% on a held-out set of tasks, a reproducible baseline.',
+      'Now comparing against Gemini and fine-tuning with LoRA on a local GPU to measure improvement.',
     ],
   },
   {
