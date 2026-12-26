@@ -1,6 +1,6 @@
 # Siyad Yusuf — Portfolio
 
-Personal portfolio site for [Siyad Yusuf](https://www.linkedin.com/in/siyad-yusuf-08b446263/), a GMU Computer Science student (B.S. expected May 2027).
+Personal portfolio site for [Siyad Yusuf](https://www.linkedin.com/in/siyadyusuf/), a GMU Computer Science student (B.S. expected Aug 2027).
 
 Dark, single-column layout with About, tech stack, education, recognition, projects (including a virus-style animation for [YPINR](https://yourprinceisnotreal.net/)), live GitHub activity, a phone-style blog with a password-protected editor, and a contact form.
 

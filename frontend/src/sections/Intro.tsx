@@ -6,7 +6,7 @@ import { PROFILE } from '../data/resume'
 
 const TERMINAL = [
   { cmd: 'whoami', out: 'siyad yusuf · computer science @ george mason university' },
-  { cmd: 'cat ./now.txt', out: 'seeking software engineering internships' },
+  { cmd: 'cat ./now.txt', out: 'seeking software and ML internships and new grad roles' },
 ]
 
 function useReducedMotion() {
@@ -90,7 +90,12 @@ function PixelField() {
   )
 }
 
-const ROLES = ['Computer Science @ GMU', 'Founder @ Uference', 'Seeking SWE internships']
+const ROLES = [
+  'Computer Science @ GMU',
+  'Co-founder & CEO @ Uference',
+  'Forward Deployed Engineer Intern',
+  'Seeking SWE/ML internships and new grad roles',
+]
 
 /** Subtitle that flips through a few true one-liners. */
 function FlipText() {
@@ -115,7 +120,7 @@ function Row({ icon, children }: { icon: ReactNode; children: ReactNode }) {
   return (
     <li className="flex items-center gap-3 font-mono text-sm text-zinc-200">
       <span className="icon-box size-7">{icon}</span>
-      <span className="min-w-0 truncate">{children}</span>
+      <span className="min-w-0 break-words">{children}</span>
     </li>
   )
 }
@@ -143,7 +148,7 @@ export function Intro() {
         <div className="shrink-0 border-r border-line p-3">
           <div className="relative grid size-24 place-items-center rounded-full border border-border bg-[radial-gradient(circle_at_30%_25%,#27272a,#0b0b0d_70%)] text-zinc-100 sm:size-28">
             <Monogram className="h-7 sm:h-8" />
-            <span className="absolute right-1.5 bottom-1.5 flex size-4 items-center justify-center rounded-full bg-bg" title="Open to internships">
+            <span className="absolute right-1.5 bottom-1.5 flex size-4 items-center justify-center rounded-full bg-bg" title="Open to software and ML internships and new grad roles">
               <span className="size-2.5 rounded-full bg-accent shadow-[0_0_10px_var(--color-accent)]" />
             </span>
           </div>
@@ -194,12 +199,12 @@ export function Intro() {
         <ul className="space-y-2.5 p-4 sm:border-r sm:border-line">
           <Row icon={<Code className={ic} aria-hidden="true" />}>CS @ George Mason University</Row>
           <Row icon={<Lightbulb className={ic} aria-hidden="true" />}>
-            Founder @{' '}
+            Co-founder & CEO @{' '}
             <a className="link-underline" href="https://uference.com" target="_blank" rel="noopener noreferrer">
               Uference
             </a>
           </Row>
-          <Row icon={<GraduationCap className={ic} aria-hidden="true" />}>B.S. expected May 2027</Row>
+          <Row icon={<GraduationCap className={ic} aria-hidden="true" />}>B.S. expected Aug 2027</Row>
         </ul>
         <ul className="space-y-2.5 border-t border-line p-4 sm:border-t-0">
           <Row icon={<Mail className={ic} aria-hidden="true" />}>
@@ -213,9 +218,9 @@ export function Intro() {
             </a>
           </Row>
           <Row icon={<BriefcaseBusiness className={ic} aria-hidden="true" />}>
-            <span className="flex items-center gap-2">
-              Open to SWE internships
-              <span className="relative flex size-2">
+            <span>
+              Open to SWE/ML internships and new grad roles{' '}
+              <span className="relative inline-flex size-2 align-middle">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent/60 motion-reduce:animate-none" />
                 <span className="relative inline-flex size-2 rounded-full bg-accent" />
               </span>

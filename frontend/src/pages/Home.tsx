@@ -3,6 +3,7 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { About } from '../sections/About'
 import { Contact } from '../sections/Contact'
 import { Education, Recognition } from '../sections/Education'
+import { Experience } from '../sections/Experience'
 import { GitHubSection } from '../sections/GitHub'
 import { Intro } from '../sections/Intro'
 import { Projects } from '../sections/Projects'
@@ -16,6 +17,7 @@ export default function Home() {
         <Intro />
         <About />
         <Stack />
+        <Experience />
         <Education />
         <Recognition />
         <Projects />

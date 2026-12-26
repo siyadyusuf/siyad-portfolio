@@ -34,7 +34,7 @@ export function Contact() {
     <Section id="contact" title="Contact">
       <div className="screen-line-bottom grid gap-0 sm:grid-cols-[14rem_1fr]">
         <div className="p-4 text-sm leading-relaxed text-muted sm:border-r sm:border-dashed sm:border-line">
-          <p>Have an internship opening or a question? Send a note here or email</p>
+          <p>Have a software or ML internship, new grad opening, or a question? Send a note here or email</p>
           <a className="link-underline mt-1 inline-block font-mono text-zinc-200" href={`mailto:${PROFILE.email}`}>
             {PROFILE.email}
           </a>

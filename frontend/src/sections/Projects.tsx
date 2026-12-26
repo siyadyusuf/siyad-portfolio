@@ -1,4 +1,4 @@
-import { ChevronDown, Cpu, Link2, Network, PackageSearch } from 'lucide-react'
+import { Box, ChevronDown, Cpu, Link2, ListChecks, Network, PackageSearch } from 'lucide-react'
 import { useId, useState, type ReactNode } from 'react'
 import { Section } from '../components/Layout'
 import { VirusCanvas } from '../components/VirusCanvas'
@@ -24,7 +24,9 @@ function VirusGlyph({ className = 'size-3.5' }: { className?: string }) {
 
 const ICONS: Record<string, ReactNode> = {
   uference: <Cpu className="size-3.5" aria-hidden="true" />,
+  'llm-eval': <ListChecks className="size-3.5" aria-hidden="true" />,
   ypinr: <VirusGlyph />,
+  'chip-viewer': <Box className="size-3.5" aria-hidden="true" />,
   homelab: <Network className="size-3.5" aria-hidden="true" />,
   inventory: <PackageSearch className="size-3.5" aria-hidden="true" />,
 }
@@ -60,10 +62,10 @@ function ProjectItem({ p, media }: { p: Project; media?: ReactNode }) {
           {p.url && (
             <a
               href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={p.url.startsWith('/') ? undefined : '_blank'}
+              rel={p.url.startsWith('/') ? undefined : 'noopener noreferrer'}
               className="grid size-8 place-items-center rounded-md text-muted transition-colors hover:bg-zinc-900 hover:text-fg"
-              aria-label={`Visit ${p.name} (opens in a new tab)`}
+              aria-label={p.url.startsWith('/') ? `Read the ${p.name} blog post` : `Visit ${p.name} (opens in a new tab)`}
               title={p.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}
             >
               <Link2 className="size-4" aria-hidden="true" />
